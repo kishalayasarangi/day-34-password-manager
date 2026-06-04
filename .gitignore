@@ -1,0 +1,5 @@
+passwords.enc
+.key
+.master
+__pycache__/
+*.pyc
